@@ -141,16 +141,23 @@ Jawab `y` saat ditanya. Di Windows, jika muncul galat `'charmap' codec can't enc
 
 ### 4. Siapkan bobot model
 
-> [!WARNING]
-> File bobot model (`best.pt`) **tidak disertakan** di repositori. Tanpa file ini, analisis video akan menolak berjalan.
+File bobot model (`best.pt`, 5,5 MB) tidak disimpan di dalam kode, tetapi tersedia di [GitHub Releases](https://github.com/amirullah310/casa-ai/releases/tag/model-v1.0). Tanpa file ini, analisis video akan menolak berjalan.
 
-Latih model dengan notebook [`train model/train.ipynb`](train%20model/train.ipynb), atau letakkan bobot yang sudah ada di:
+Unduh [`best.pt`](https://github.com/amirullah310/casa-ai/releases/download/model-v1.0/best.pt), lalu letakkan di:
 
 ```
 train model/runs/train_sperma_undersampled_cepat2/weights/best.pt
 ```
 
-Setelah memakai bobot baru, buat ulang profil referensi untuk pemeriksaan kesesuaian input:
+Atau unduh langsung dengan [GitHub CLI](https://cli.github.com/) dari folder utama repositori:
+
+```bash
+gh release download model-v1.0 -R amirullah310/casa-ai -p best.pt -D "train model/runs/train_sperma_undersampled_cepat2/weights"
+```
+
+SHA-256: `acdd1ebce4d4f1b61279843ff5dc7435718956ed7e40f6ba481c5deeda310588`. Checksum ini sama dengan yang tercatat di profil referensi, jadi tidak perlu langkah tambahan.
+
+Jika melatih model sendiri dengan notebook [`train model/train.ipynb`](train%20model/train.ipynb), buat ulang profil referensi untuk pemeriksaan kesesuaian input:
 
 ```bash
 cd "train model"
