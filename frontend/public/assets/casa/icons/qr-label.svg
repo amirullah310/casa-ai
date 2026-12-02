@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#0F2B2A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="qr-label-title">
+  <title id="qr-label-title">Label sampel</title>
+  <path d="M13 9h31l12 12v29a5 5 0 0 1-5 5H13a5 5 0 0 1-5-5V14a5 5 0 0 1 5-5Z" fill="#FFFFFF"/>
+  <circle cx="45" cy="20" r="3" fill="#C1D72E"/>
+  <rect x="16" y="20" width="10" height="10" rx="1" fill="#D6F0EC"/>
+  <rect x="16" y="36" width="10" height="10" rx="1" fill="#D6F0EC"/>
+  <rect x="32" y="36" width="10" height="10" rx="1" fill="#D6F0EC"/>
+  <path d="M21 25h.1M21 41h.1M37 41h.1" stroke="#00AFA0"/>
+  <path d="M32 21v7h6m-6-3h6m8 11v5m-2 5h3" stroke="#00AFA0"/>
+</svg>

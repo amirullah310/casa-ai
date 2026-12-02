@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#0F2B2A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="search-title">
+  <title id="search-title">Pencarian</title>
+  <circle cx="27" cy="27" r="18" fill="#D6F0EC"/>
+  <circle cx="27" cy="27" r="11" fill="#FFFFFF" stroke="#00AFA0"/>
+  <path d="m40 40 5 5"/>
+  <path d="m45 42 12 12-4 4-12-12Z" fill="#00AFA0"/>
+  <path d="M21 26a7 7 0 0 1 6-6"/>
+  <circle cx="50" cy="13" r="3" fill="#C1D72E" stroke="none"/>
+</svg>

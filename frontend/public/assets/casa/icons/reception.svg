@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#0F2B2A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="reception-title">
+  <title id="reception-title">Petugas front office</title>
+  <circle cx="23" cy="17" r="8" fill="#D6F0EC"/>
+  <path d="M9 38v-3c0-6 6-10 14-10s14 4 14 10v3" fill="#D6F0EC"/>
+  <path d="M14 16a9 9 0 0 1 18 0v8h-6" stroke="#00AFA0"/>
+  <rect x="34" y="23" width="22" height="17" rx="2" fill="#FFFFFF"/>
+  <path d="M45 40v5m-6 0h12"/>
+  <rect x="7" y="45" width="50" height="11" rx="2" fill="#D6F0EC"/>
+  <path d="M11 39h13"/>
+  <circle cx="45" cy="31" r="3" fill="#C1D72E" stroke="none"/>
+</svg>

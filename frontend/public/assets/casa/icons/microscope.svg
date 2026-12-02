@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#0F2B2A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="microscope-title">
+  <title id="microscope-title">Mikroskop</title>
+  <path d="M20 50V36c0-8 5-14 13-17"/>
+  <path d="m31 12 8-4 12 23-8 4z" fill="#D6F0EC"/>
+  <path d="m28 10 12-6 3 6-12 6z" fill="#00AFA0"/>
+  <path d="m44 34 3 6 5-3-3-6" fill="#00AFA0"/>
+  <path d="M25 41h27M39 42v5"/>
+  <circle cx="21" cy="36" r="5" fill="#C1D72E"/>
+  <path d="M14 50h33a5 5 0 0 1 5 5v2H9v-2a5 5 0 0 1 5-5Z" fill="#D6F0EC"/>
+  <path d="M31 49h12" stroke="#00AFA0"/>
+</svg>

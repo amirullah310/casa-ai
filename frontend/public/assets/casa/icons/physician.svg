@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#0F2B2A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="physician-title">
+  <title id="physician-title">Dokter</title>
+  <circle cx="32" cy="18" r="10" fill="#D6F0EC"/>
+  <path d="M12 55V44c0-8 9-13 20-13s20 5 20 13v11Z" fill="#FFFFFF"/>
+  <path d="m25 32 7 10 7-10M32 42v13" stroke="#00AFA0"/>
+  <path d="M22 33v7a5 5 0 0 0 10 0v-4m-10 4h10m-5 5v4a6 6 0 0 0 12 0v-5"/>
+  <circle cx="39" cy="42" r="4" fill="#C1D72E"/>
+  <path d="M45 11v8m-4-4h8" stroke="#00AFA0"/>
+</svg>

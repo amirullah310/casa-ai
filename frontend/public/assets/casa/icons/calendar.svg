@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#0F2B2A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="calendar-title">
+  <title id="calendar-title">Kalender</title>
+  <rect x="9" y="13" width="46" height="42" rx="5" fill="#FFFFFF"/>
+  <path d="M14 13h36a5 5 0 0 1 5 5v7H9v-7a5 5 0 0 1 5-5Z" fill="#D6F0EC"/>
+  <path d="M21 8v10M43 8v10"/>
+  <rect x="17" y="32" width="7" height="7" rx="2" fill="#00AFA0" stroke="none"/>
+  <rect x="29" y="32" width="7" height="7" rx="2" fill="#D6F0EC" stroke="none"/>
+  <rect x="41" y="32" width="7" height="7" rx="2" fill="#D6F0EC" stroke="none"/>
+  <rect x="17" y="43" width="7" height="7" rx="2" fill="#D6F0EC" stroke="none"/>
+  <rect x="29" y="43" width="7" height="7" rx="2" fill="#C1D72E" stroke="none"/>
+  <rect x="41" y="43" width="7" height="7" rx="2" fill="#D6F0EC" stroke="none"/>
+</svg>

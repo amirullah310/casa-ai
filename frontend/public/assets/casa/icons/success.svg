@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#0F2B2A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="success-title">
+  <title id="success-title">Berhasil</title>
+  <circle cx="32" cy="32" r="23" fill="#D6F0EC"/>
+  <circle cx="32" cy="32" r="16" fill="#FFFFFF" stroke="#00AFA0"/>
+  <path d="m23 32 6 6 13-14" stroke="#00AFA0"/>
+  <path d="M52 7v8m-4-4h8" stroke="#C1D72E"/>
+  <circle cx="10" cy="52" r="3" fill="#C1D72E" stroke="none"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#0F2B2A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="sample-rack-title">
+  <title id="sample-rack-title">Rak sampel</title>
+  <rect x="12" y="13" width="10" height="35" rx="5" fill="#D6F0EC"/>
+  <rect x="27" y="13" width="10" height="35" rx="5" fill="#D6F0EC"/>
+  <rect x="42" y="13" width="10" height="35" rx="5" fill="#D6F0EC"/>
+  <path d="M17 27v13m15-18v18m15-10v10" stroke="#00AFA0"/>
+  <rect x="10" y="8" width="14" height="7" rx="2" fill="#00AFA0"/>
+  <rect x="25" y="8" width="14" height="7" rx="2" fill="#C1D72E"/>
+  <rect x="40" y="8" width="14" height="7" rx="2" fill="#00AFA0"/>
+  <rect x="7" y="35" width="50" height="7" rx="2" fill="#FFFFFF"/>
+  <path d="M11 42v13m42-13v13M8 55h48"/>
+</svg>

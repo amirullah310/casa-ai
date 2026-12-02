@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#0F2B2A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="specimen-cup-title">
+  <title id="specimen-cup-title">Wadah spesimen</title>
+  <path d="m14 20 3 31a6 6 0 0 0 6 5h18a6 6 0 0 0 6-5l3-31" fill="#D6F0EC"/>
+  <rect x="11" y="11" width="42" height="10" rx="3" fill="#00AFA0"/>
+  <path d="M18 14v4m7-4v4m7-4v4m7-4v4m7-4v4" stroke="#D6F0EC"/>
+  <rect x="20" y="28" width="24" height="18" rx="3" fill="#FFFFFF"/>
+  <path d="M25 34h14m-14 6h8" stroke="#00AFA0"/>
+  <path d="M25 51h14" stroke="#C1D72E"/>
+</svg>

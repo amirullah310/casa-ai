@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#0F2B2A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="administrator-title">
+  <title id="administrator-title">Administrator</title>
+  <rect x="8" y="10" width="48" height="44" rx="5" fill="#FFFFFF"/>
+  <path d="M8 21h48"/>
+  <path d="M15 16h.1m5 0h.1m5 0h.1" stroke="#00AFA0"/>
+  <circle cx="23" cy="33" r="5" fill="#D6F0EC"/>
+  <path d="M14 46v-1a9 7 0 0 1 18 0v1Z" fill="#D6F0EC"/>
+  <path d="M39 29v18m8-18v18" stroke="#00AFA0"/>
+  <rect x="36" y="32" width="6" height="5" rx="2" fill="#C1D72E"/>
+  <rect x="44" y="40" width="6" height="5" rx="2" fill="#C1D72E"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#0F2B2A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="shield-lock-title">
+  <title id="shield-lock-title">Privasi dan keamanan</title>
+  <path d="M32 7c6 5 15 7 22 8v17c0 12-10 21-22 26C20 53 10 44 10 32V15c7-1 16-3 22-8Z" fill="#D6F0EC"/>
+  <path d="M25 29v-4a7 7 0 0 1 14 0v4" stroke="#00AFA0"/>
+  <rect x="21" y="29" width="22" height="17" rx="4" fill="#FFFFFF"/>
+  <circle cx="32" cy="36" r="2" fill="#C1D72E"/>
+  <path d="M32 38v3"/>
+</svg>

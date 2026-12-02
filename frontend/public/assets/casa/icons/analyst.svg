@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#0F2B2A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="analyst-title">
+  <title id="analyst-title">Analis laboratorium</title>
+  <circle cx="29" cy="19" r="10" fill="#D6F0EC"/>
+  <rect x="18" y="15" width="22" height="8" rx="3" fill="#FFFFFF"/>
+  <path d="M29 16v6" stroke="#00AFA0"/>
+  <path d="M10 55V44c0-8 8-13 19-13s19 5 19 13v11Z" fill="#FFFFFF"/>
+  <path d="m21 33 8 12 8-12M29 45v10" stroke="#00AFA0"/>
+  <path d="M17 45h5v6h-5Z" fill="#D6F0EC"/>
+  <path d="M46 31h8v8l5 12a4 4 0 0 1-4 5H45a4 4 0 0 1-4-5l5-12Z" fill="#D6F0EC"/>
+  <path d="M45 46h10l3 7H42Z" fill="#C1D72E" stroke="none"/>
+  <path d="M44 31h12"/>
+</svg>

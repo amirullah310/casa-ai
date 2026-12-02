@@ -1,0 +1,333 @@
+/*
+ * Halaman login, gaya bersih yang sama dengan landing page dan dashboard:
+ * latar putih, judul serif, input bergaris tipis, tombol pill hitam, aksen lime + teal.
+ * Hanya dipakai LoginPage.jsx.
+ */
+.login-page-root {
+  /* Selalu terang, walau tema gelap dashboard masih aktif di <html> */
+  color-scheme: light;
+  --ink: #0B0F19;
+  --ink-2: #4A5261;
+  --ink-3: #8A92A0;
+  --line: #E7E9EE;
+  --tint: #F6F8FB;
+  --teal-ink: #00786E;
+  --lime: #C1D72E;
+  --lime-ring: rgba(193, 215, 46, 0.45);
+  --danger: #B42318;
+  --serif: 'Instrument Serif', 'Times New Roman', Georgia, serif;
+
+  /* Warna ilustrasi, sama dengan .landing di landing.css */
+  --ill-ink: #0F2B2A;
+  --ill-mid: #00AFA0;
+  --ill-soft: #D6F0EC;
+  --ill-paper: #FFFFFF;
+  --ill-screen: #EFF8F6;
+  --ill-ok: #00AFA0;
+  --ill-sun: #C1D72E;
+  --ill-lime: #C1D72E;
+  --ill-rec: #E5484D;
+
+  min-height: 100vh;
+  background: #FFFFFF;
+  color: var(--ink);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.auth-shell {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+/* ─── Kembali ke beranda ─── */
+.auth-back-home {
+  position: absolute;
+  top: 24px;
+  left: 32px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  color: var(--ink-2);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.auth-back-home:hover {
+  color: var(--ink);
+}
+
+/* ─── Panel kiri: form ─── */
+.auth-pane {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 96px 32px 64px;
+}
+
+.login-header {
+  margin-bottom: 36px;
+}
+
+.login-eyebrow {
+  display: block;
+  margin-bottom: 14px;
+  color: var(--teal-ink);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.login-title {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(2.5rem, 5vw, 3.25rem);
+  font-weight: 400;
+  line-height: 1.04;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+.login-title em {
+  font-style: italic;
+}
+
+.login-subtitle {
+  margin: 16px 0 0;
+  color: var(--ink-2);
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+
+.auth-login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.login-form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--ink);
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+.login-input-wrap {
+  position: relative;
+}
+
+.login-input-icon {
+  position: absolute;
+  top: 50%;
+  left: 16px;
+  transform: translateY(-50%);
+  color: var(--ink-3);
+  pointer-events: none;
+}
+
+.login-input {
+  width: 100%;
+  height: 50px;
+  padding: 0 48px 0 46px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #FFFFFF;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-input::placeholder {
+  color: var(--ink-3);
+}
+
+.login-input:focus {
+  outline: none;
+  border-color: var(--ink);
+  box-shadow: 0 0 0 3px var(--lime-ring);
+}
+
+.login-input:-webkit-autofill,
+.login-input:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--ink);
+  -webkit-box-shadow: 0 0 0 1000px #FFFFFF inset;
+}
+
+.password-toggle-btn {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  transform: translateY(-50%);
+  border: 0;
+  border-radius: 9999px;
+  background: transparent;
+  color: var(--ink-3);
+  cursor: pointer;
+}
+
+.password-toggle-btn:hover {
+  background: var(--tint);
+  color: var(--ink);
+}
+
+.login-error-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  border: 1px solid #F3C7C3;
+  border-radius: 12px;
+  background: #FEF3F2;
+  color: var(--danger);
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.login-error-alert svg {
+  flex: none;
+  margin-top: 2px;
+}
+
+.btn-login-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 50px;
+  margin-top: 4px;
+  border: 0;
+  border-radius: 9999px;
+  background: var(--ink);
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-login-submit:hover {
+  background: #232838;
+}
+
+.btn-login-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-back-home:focus-visible,
+.password-toggle-btn:focus-visible,
+.btn-login-submit:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+/* ─── Panel kanan: informasi ─── */
+/* Panel penuh sampai tepi layar (atas, bawah, kanan), tanpa sudut membulat */
+.auth-overlay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 40px;
+  border-left: 1px solid var(--line);
+  background: var(--tint);
+}
+
+.auth-overlay-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 420px;
+  text-align: center;
+}
+
+.auth-visual {
+  width: min(100%, 380px);
+  margin-bottom: 32px;
+}
+
+.auth-visual svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.auth-overlay-inner .brand-logos {
+  margin-bottom: 20px;
+}
+
+.auth-overlay-inner h2 {
+  margin: 0 0 12px;
+  font-family: var(--serif);
+  font-size: 2.1rem;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.auth-overlay-inner p {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.auth-overlay-inner .auth-info-note {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  color: var(--ink-2);
+  font-size: 0.88rem;
+  text-align: left;
+}
+
+.auth-info-note svg {
+  flex: none;
+  margin-top: 3px;
+  color: var(--teal-ink);
+}
+
+/* ─── Responsif ─── */
+@media (max-width: 900px) {
+  .auth-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-pane {
+    padding: 88px 16px 40px;
+  }
+
+  /* Di layar kecil hanya form yang tampil */
+  .auth-overlay {
+    display: none;
+  }
+
+  .auth-back-home {
+    top: 20px;
+    left: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .login-input,
+  .btn-login-submit {
+    transition: none;
+  }
+}

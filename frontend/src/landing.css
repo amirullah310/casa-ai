@@ -1,0 +1,1261 @@
+/*
+ * Landing page CASA-AI, gaya bersih: latar putih, judul serif dengan bagian miring,
+ * tombol pill hitam, garis tipis, dan ilustrasi datar biru-navy.
+ * Semua kelas berawalan lc- (kecuali .landing dan sidebar ponsel pp-) agar tidak
+ * bertabrakan dengan CSS dashboard.
+ */
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap');
+
+html {
+  scroll-behavior: smooth;
+}
+
+.landing {
+  /* Landing page selalu terang walau tema gelap dashboard masih aktif di <html> */
+  color-scheme: light;
+
+  --ink: #0B0F19;
+  --ink-2: #4A5261;
+  --ink-3: #8A92A0;
+  --line: #E7E9EE;
+  --line-strong: #D5D9E0;
+  --paper: #FFFFFF;
+  --tint: #F6F8FB;
+  /* Warna identitas CASA-AI: teal dan lime. Teks teal memakai versi gelap agar terbaca. */
+  --teal: #00AFA0;
+  --teal-ink: #00786E;
+  --lime: #C1D72E;
+  --accent: var(--teal-ink);
+  --accent-soft: #F2F7D9;
+
+  /* Warna ilustrasi */
+  --ill-ink: #0F2B2A;
+  --ill-mid: #00AFA0;
+  --ill-soft: #D6F0EC;
+  --ill-paper: #FFFFFF;
+  --ill-screen: #EFF8F6;
+  --ill-ok: #00AFA0;
+  --ill-sun: #C1D72E;
+  --ill-lime: #C1D72E;
+  --ill-rec: #E5484D;
+
+  --serif: 'Instrument Serif', 'Times New Roman', Georgia, serif;
+  --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  min-height: 100vh;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.landing *,
+.landing *::before,
+.landing *::after {
+  box-sizing: border-box;
+}
+
+/* :where() membuat reset ini berspesifisitas nol, sehingga margin kelas lc- tetap berlaku */
+:where(.landing) :where(h1, h2, h3, h4, p) {
+  margin: 0;
+}
+
+.landing a {
+  color: inherit;
+}
+
+.landing button {
+  font-family: inherit;
+}
+
+.landing [id] {
+  scroll-margin-top: 80px;
+}
+
+.landing :focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+/* ─── Tombol ─── */
+.lc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 24px;
+  border-radius: 9999px;
+  border: 1px solid transparent;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lc-btn-dark {
+  background: var(--ink);
+  color: #FFFFFF;
+  box-shadow: 0 1px 2px rgba(11, 15, 25, 0.12);
+}
+
+.lc-btn-dark:hover {
+  background: #232838;
+  transform: translateY(-1px);
+}
+
+.lc-btn-sm {
+  padding: 10px 20px;
+  font-size: 0.9rem;
+}
+
+.lc-btn-circle {
+  width: 46px;
+  height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  box-shadow: 0 2px 8px rgba(11, 15, 25, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lc-btn-circle:hover {
+  transform: translateY(2px);
+  box-shadow: 0 4px 14px rgba(11, 15, 25, 0.12);
+}
+
+/* ─── Navbar ─── */
+.lc-nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 18px 32px;
+}
+
+.lc-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.lc-brand-name {
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.lc-brand-name span {
+  color: var(--accent);
+}
+
+.lc-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.lc-nav-links a {
+  color: var(--ink-2);
+  font-size: 0.92rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.lc-nav-links a:hover {
+  color: var(--ink);
+}
+
+.lc-nav-action {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.lc-float-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 60;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+  transform: translateY(-100%);
+  visibility: hidden;
+  transition: transform 0.25s ease, visibility 0s linear 0.25s;
+}
+
+.lc-float-nav.visible {
+  transform: translateY(0);
+  visibility: visible;
+  transition: transform 0.25s ease;
+}
+
+.lc-float-nav .lc-nav-inner {
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+/* ─── Hero ─── */
+.lc-hero {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 72px 24px 48px;
+  text-align: center;
+}
+
+.lc-hero-title {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(2.9rem, 7.2vw, 5.6rem);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.lc-hero-title em,
+.lc-h2 em {
+  font-style: italic;
+}
+
+/* Sorotan lime tipis di frasa miring judul hero, seperti stabilo */
+.lc-hero-title em {
+  padding: 0 0.06em;
+  background: linear-gradient(transparent 62%, rgba(193, 215, 46, 0.55) 62%, rgba(193, 215, 46, 0.55) 92%, transparent 92%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* Judul dibagi ke baris yang seimbang, paragraf menghindari satu kata di baris terakhir */
+.lc-hero-title,
+.lc-h2,
+.lc-panel h3 {
+  text-wrap: balance;
+}
+
+.lc-hero-lead,
+.lc-lead {
+  text-wrap: pretty;
+}
+
+.lc-hero-lead {
+  max-width: 600px;
+  margin: 28px auto 0;
+  color: var(--ink-2);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.lc-hero-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+/* ─── Ilustrasi alur ─── */
+.lc-illustrations {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.45fr 1fr 1fr;
+  align-items: end;
+  gap: 8px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px 32px 0;
+}
+
+.lc-ill svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Layar pertama: navbar, judul, dan ilustrasi pas setinggi layar.
+   Ukuran judul dan ilustrasi ikut tinggi layar, jadi tetap muat di laptop pendek atau saat di-zoom. */
+@media (min-width: 761px) {
+  .lc-first-screen {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    height: 100svh;
+    min-height: 600px;
+  }
+
+  .lc-first-screen .lc-hero {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 0;
+    padding: 2vh 24px;
+  }
+
+  .lc-first-screen .lc-hero-title {
+    font-size: clamp(2.6rem, min(7.2vw, 10.5vh), 5.6rem);
+  }
+
+  .lc-first-screen .lc-hero-lead {
+    margin-top: clamp(14px, 3vh, 28px);
+  }
+
+  .lc-first-screen .lc-hero-actions {
+    margin-top: clamp(18px, 3.5vh, 32px);
+  }
+
+  .lc-first-screen .lc-illustrations {
+    flex: none;
+    padding-top: 0;
+  }
+
+  /* Tinggi ilustrasi dibatasi; SVG rata bawah (xMidYMax) sehingga tetap menempel di garis dasar */
+  .lc-first-screen .lc-ill svg {
+    max-height: 25vh;
+  }
+}
+
+/* ─── Bagian umum ─── */
+.lc-section {
+  padding: 112px 0;
+  border-top: 1px solid var(--line);
+}
+
+.lc-section-tint {
+  background: var(--tint);
+}
+
+.lc-container {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.lc-container-narrow {
+  max-width: 880px;
+}
+
+.lc-section-head {
+  max-width: 720px;
+  margin: 0 auto 56px;
+  text-align: center;
+}
+
+.lc-eyebrow {
+  display: inline-block;
+  margin-bottom: 14px;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.lc-h2 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(2.2rem, 4.6vw, 3.5rem);
+  line-height: 1.06;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+
+.lc-lead {
+  margin-top: 18px;
+  color: var(--ink-2);
+  font-size: 1.02rem;
+  line-height: 1.7;
+}
+
+.lc-h3 {
+  margin: 56px 0 20px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.lc-muted {
+  color: var(--ink-3);
+  font-weight: 400;
+}
+
+.lc-step-num {
+  font-family: var(--serif);
+  font-size: 1.6rem;
+  line-height: 1;
+  color: var(--accent);
+}
+
+/* ─── Alur kerja ─── */
+.lc-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+
+.lc-step {
+  padding: 28px 24px 32px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.lc-step-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+/* Ikon dari paket aset (public/assets/casa/icons); terlalu detail di bawah 40px */
+.lc-icon {
+  display: block;
+  flex: none;
+  object-fit: contain;
+}
+
+.lc-panel-icon {
+  margin-bottom: 16px;
+}
+
+.lc-step-role {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--ink-3);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.lc-step h3,
+.lc-pipeline h3 {
+  margin-bottom: 10px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.lc-step p,
+.lc-pipeline p {
+  color: var(--ink-2);
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+/* ─── Peran ─── */
+.lc-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 32px;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 9999px;
+  background: var(--paper);
+}
+
+.lc-tab {
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 9999px;
+  background: transparent;
+  color: var(--ink-2);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.lc-tab:hover {
+  color: var(--ink);
+}
+
+.lc-tab.active {
+  background: var(--ink);
+  color: #FFFFFF;
+}
+
+.lc-role-card {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 48px;
+  padding: 44px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--paper);
+}
+
+.lc-role-icon {
+  margin-bottom: 16px;
+}
+
+.lc-role-main h3 {
+  margin-bottom: 12px;
+  font-family: var(--serif);
+  font-size: 2.2rem;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.lc-role-main p {
+  color: var(--ink-2);
+  line-height: 1.7;
+}
+
+.lc-role-main .lc-role-menus {
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  font-size: 0.88rem;
+}
+
+.lc-role-menus strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.lc-checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lc-checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: var(--ink-2);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.lc-check {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  margin-top: 1px;
+  border-radius: 9999px;
+  background: var(--ink);
+  color: var(--lime);
+}
+
+/* ─── Analisis ─── */
+.lc-pipeline {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 32px;
+  margin: 0 0 56px;
+  padding: 0;
+  list-style: none;
+}
+
+.lc-pipeline li {
+  padding-top: 20px;
+  border-top: 2px solid var(--ink);
+}
+
+.lc-pipeline .lc-step-num {
+  display: block;
+  margin-bottom: 14px;
+}
+
+.lc-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--paper);
+}
+
+.lc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.lc-table th {
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-3);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.lc-table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-2);
+  vertical-align: top;
+  line-height: 1.55;
+}
+
+.lc-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.lc-td-strong {
+  color: var(--ink) !important;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.lc-td-nowrap {
+  white-space: nowrap;
+}
+
+.lc-tag {
+  display: inline-block;
+  padding: 4px 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 9999px;
+  background: var(--paper);
+  color: var(--ink-2);
+  font-size: 0.78rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.lc-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.lc-rules {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.lc-rule {
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--paper);
+}
+
+.lc-rule-code {
+  display: block;
+  margin-bottom: 14px;
+  font-family: var(--serif);
+  font-size: 2.6rem;
+  line-height: 1;
+  color: var(--accent);
+}
+
+.lc-rule h4 {
+  margin-bottom: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.lc-rule p {
+  color: var(--ink-2);
+  font-size: 0.92rem;
+}
+
+/* ─── Keamanan ─── */
+.lc-security {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.lc-security-side {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.lc-panel {
+  padding: 36px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--paper);
+}
+
+.lc-panel h3 {
+  margin-bottom: 20px;
+  font-family: var(--serif);
+  font-size: 1.9rem;
+  font-weight: 400;
+  line-height: 1.12;
+}
+
+.lc-panel p {
+  color: var(--ink-2);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.lc-panel-note {
+  background: var(--accent-soft);
+  border-color: transparent;
+}
+
+.lc-panel-note .lc-eyebrow {
+  margin-bottom: 10px;
+}
+
+.lc-panel-note h3 {
+  margin-bottom: 12px;
+}
+
+/* ─── FAQ ─── */
+.lc-faq-tabs {
+  display: inline-flex;
+  gap: 4px;
+  margin-bottom: 28px;
+  padding: 4px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--paper);
+}
+
+.lc-faq-tab {
+  padding: 9px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--ink-2);
+  font: 500 0.9rem var(--sans);
+  cursor: pointer;
+}
+
+.lc-faq-tab:hover {
+  color: var(--ink);
+}
+
+.lc-faq-tab.active {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.lc-faq-tab:focus-visible,
+.lc-contact-link:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 2px;
+}
+
+.lc-faq {
+  border-top: 1px solid var(--line-strong);
+}
+
+.lc-faq-item {
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.lc-faq-q {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+  padding: 24px 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font-size: 1.05rem;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+}
+
+.lc-faq-icon {
+  flex: none;
+  color: var(--ink-2);
+  transition: transform 0.25s ease;
+}
+
+.lc-faq-item.open .lc-faq-icon {
+  transform: rotate(45deg);
+  color: var(--ink);
+}
+
+.lc-faq-a {
+  padding: 0 48px 26px 0;
+}
+
+.lc-faq-a p {
+  color: var(--ink-2);
+  line-height: 1.75;
+}
+
+/* ─── Kontak ─── */
+.lc-contact-name {
+  margin-bottom: 16px;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.lc-contact-channels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lc-contact-link {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  height: 100%;
+  padding: 18px 20px;
+  border: 1px solid var(--line-strong);
+  border-radius: 16px;
+  background: var(--paper);
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 0.2s ease;
+}
+
+.lc-contact-link:hover {
+  border-color: var(--ink);
+}
+
+.lc-contact-link svg {
+  flex: none;
+  color: var(--teal-ink);
+}
+
+.lc-contact-label {
+  display: block;
+  color: var(--ink-3);
+  font-size: 0.78rem;
+}
+
+.lc-contact-value {
+  display: block;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.lc-contact-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 32px;
+  margin-top: 20px;
+}
+
+.lc-contact-meta p {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: var(--ink-2);
+}
+
+.lc-contact-meta svg {
+  flex: none;
+  margin-top: 4px;
+  color: var(--teal-ink);
+}
+
+.lc-contact-empty {
+  padding: 20px 24px;
+  border: 1px solid var(--line-strong);
+  border-radius: 16px;
+  color: var(--ink-2);
+  line-height: 1.7;
+}
+
+.lc-contact-note {
+  margin-top: 20px;
+  color: var(--ink-3);
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+/* ─── Ajakan ─── */
+.lc-cta {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 120px 24px;
+  text-align: center;
+}
+
+.lc-cta .lc-lead {
+  margin-bottom: 32px;
+}
+
+/* ─── Footer ─── */
+.lc-footer {
+  padding-top: 64px;
+  border-top: 1px solid var(--line);
+}
+
+.lc-footer-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1.4fr;
+  gap: 40px;
+}
+
+.lc-footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.lc-footer p {
+  color: var(--ink-2);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.lc-footer-col h4 {
+  margin-bottom: 14px;
+  color: var(--ink);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.lc-footer-col ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lc-footer-col a {
+  color: var(--ink-2);
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.lc-footer-col a:hover {
+  color: var(--ink);
+}
+
+.lc-footer-bottom {
+  margin-top: 56px;
+  padding: 24px 0 32px;
+  border-top: 1px solid var(--line);
+  color: var(--ink-3);
+  font-size: 0.85rem;
+}
+
+/* Judul model 3D mengikuti tipografi serif landing page */
+.landing .c3d-head h2 {
+  font-family: var(--serif);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+
+/* ─── Menu titik tiga + sidebar ponsel ─── */
+.pp-menu-btn {
+  display: none;
+  width: 40px;
+  height: 40px;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #E7E9EE;
+  border-radius: 9999px;
+  background: #FFFFFF;
+  color: #0B0F19;
+  cursor: pointer;
+}
+
+.pp-menu-btn:hover {
+  background: #F6F8FB;
+}
+
+.pp-menu-btn:focus-visible,
+.pp-drawer button:focus-visible,
+.pp-drawer-links a:focus-visible {
+  outline: 2px solid #0B0F19;
+  outline-offset: 2px;
+}
+
+/* Sidebar dirender ke document.body, jadi tidak bergantung pada .landing */
+.pp-drawer-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: flex-end;
+  background: rgba(11, 15, 25, 0.35);
+  animation: pp-fade 0.2s ease;
+}
+
+.pp-drawer {
+  display: flex;
+  flex-direction: column;
+  width: min(82vw, 320px);
+  height: 100%;
+  background: #FFFFFF;
+  color: #0B0F19;
+  border-left: 1px solid #E7E9EE;
+  box-shadow: -12px 0 32px rgba(11, 15, 25, 0.12);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  animation: pp-slide 0.25s ease;
+}
+
+.pp-drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid #E7E9EE;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.pp-drawer-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid #E7E9EE;
+  border-radius: 9999px;
+  background: #FFFFFF;
+  color: #0B0F19;
+  cursor: pointer;
+}
+
+.pp-drawer-links {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 0;
+  overflow-y: auto;
+}
+
+.pp-drawer-links a {
+  padding: 15px 20px;
+  border-bottom: 1px solid #F0F2F5;
+  color: #0B0F19;
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.pp-drawer-links a:hover {
+  background: #F6F8FB;
+}
+
+@keyframes pp-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes pp-slide {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+/* ─── Responsif ─── */
+@media (max-width: 1080px) {
+  .lc-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lc-pipeline {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lc-footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 990px) {
+  .lc-nav-links {
+    display: none;
+  }
+
+  .pp-menu-btn {
+    display: inline-flex;
+  }
+
+  .lc-role-card,
+  .lc-security {
+    grid-template-columns: 1fr;
+  }
+
+  .lc-role-card {
+    gap: 32px;
+  }
+}
+
+@media (max-width: 760px) {
+  .lc-nav-inner {
+    gap: 12px;
+    padding: 14px 16px;
+  }
+
+  .lc-brand {
+    gap: 8px;
+  }
+
+  .lc-brand .brand-logos {
+    gap: 5px;
+  }
+
+  .lc-brand .brand-logos-img {
+    height: 24px;
+    max-width: 36px;
+  }
+
+  .lc-brand-name {
+    font-size: 1rem;
+  }
+
+  .lc-hero {
+    padding: 48px 16px 32px;
+  }
+
+  .lc-hero-lead {
+    font-size: 1rem;
+  }
+
+  /* Ilustrasi: dua kolom, mikroskop selebar layar di tengah */
+  .lc-illustrations {
+    grid-template-columns: 1fr 1fr;
+    gap: 4px 12px;
+    padding: 8px 16px 0;
+  }
+
+  .lc-ill-wide {
+    grid-column: 1 / -1;
+  }
+
+  .lc-section {
+    padding: 72px 0;
+  }
+
+  .lc-container {
+    padding: 0 16px;
+  }
+
+  .lc-section-head {
+    margin-bottom: 40px;
+  }
+
+  .lc-steps,
+  .lc-pipeline,
+  .lc-rules {
+    grid-template-columns: 1fr;
+  }
+
+  .lc-pipeline {
+    gap: 28px;
+  }
+
+  .lc-role-card,
+  .lc-panel {
+    padding: 28px 22px;
+    border-radius: 20px;
+  }
+
+  .lc-tabs {
+    border-radius: 20px;
+  }
+
+  .lc-tab {
+    padding: 9px 14px;
+    font-size: 0.85rem;
+  }
+
+  .lc-table th,
+  .lc-table td {
+    padding: 12px 14px;
+  }
+
+  .lc-faq-q {
+    padding: 20px 0;
+    font-size: 1rem;
+  }
+
+  .lc-faq-a {
+    padding-right: 0;
+  }
+
+  .lc-cta {
+    padding: 80px 16px;
+  }
+
+  .lc-footer-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 380px) {
+  .lc-brand .brand-logos-img {
+    height: 20px;
+    max-width: 30px;
+  }
+
+  .lc-btn-sm {
+    padding: 9px 14px;
+  }
+
+  .pp-menu-btn {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+@media (max-width: 340px) {
+  .lc-brand-name {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .landing *,
+  .landing *::before,
+  .landing *::after,
+  .pp-drawer-overlay,
+  .pp-drawer {
+    transition-duration: 0.01ms !important;
+    animation: none !important;
+  }
+}

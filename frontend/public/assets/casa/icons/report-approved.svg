@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#0F2B2A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="report-approved-title">
+  <title id="report-approved-title">Laporan disetujui</title>
+  <path d="M15 7h23l10 10v36a4 4 0 0 1-4 4H15a4 4 0 0 1-4-4V11a4 4 0 0 1 4-4Z" fill="#FFFFFF"/>
+  <path d="M37 7v11h11" fill="#D6F0EC"/>
+  <path d="M19 18h10m-10 9h20m-20 7h16" stroke="#00AFA0"/>
+  <path d="M19 46c4-9 4 5 8-2s5 5 8-1"/>
+  <circle cx="47" cy="46" r="12" fill="#C1D72E"/>
+  <path d="m41 46 4 4 8-9"/>
+</svg>

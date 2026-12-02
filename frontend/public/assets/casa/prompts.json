@@ -1,0 +1,221 @@
+{
+  "generator": "Built-in image_gen",
+  "assets": [
+    {
+      "id": "hero-laboratory",
+      "category": "heroes",
+      "title": "Laboratorium CASA-AI",
+      "description": "Hero utama dengan mikroskop, layar pelacakan, dan perlengkapan laboratorium.",
+      "src": "heroes/hero-laboratory.png",
+      "prompt": "Use case: stylized-concept\nAsset type: landscape hero illustration for the CASA-AI laboratory software website, 1536x1024 composition.\nPrimary request: A beautifully art-directed isometric miniature andrology laboratory, one modern white-and-dark-teal optical microscope connected to a desktop screen displaying a few abstract sperm-shaped cells and delicate tracking curves, a capped sample cup, glass slide tray and small report sheet. Educational scientific context. Sophisticated soft 3D editorial illustration with matte ceramic surfaces, translucent mint glass, crisp edges, tactile fine texture and soft ambient shadows.\nScene/backdrop: warm near-white seamless studio environment, no horizon, generous negative space around entire cluster.\nComposition/framing: cohesive scene centered slightly to the right, full objects visible, eye-level three-quarter isometric viewpoint. No frame, no collage.\nColor palette: CASA-AI dark teal #0F2B2A, teal #00AFA0, pale mint #D6F0EC, lime #C1D72E accent, white.\nLighting/mood: bright soft daylight, calm clinical precision, welcoming.\nConstraints: no text, no letters, no numbers, no watermark, no logo. No diagnostic claims. Screen is conceptual decorative art, not a real result. No people, no body parts. This is one polished standalone image.",
+      "transparent": false
+    },
+    {
+      "id": "hero-clinical-team",
+      "category": "heroes",
+      "title": "Kolaborasi tim laboratorium",
+      "description": "Hero tentang kolaborasi analis, dokter, dan front office.",
+      "src": "heroes/hero-clinical-team.png",
+      "prompt": "Use case: stylized-concept\nAsset type: heroes asset for CASA-AI laboratory software, landscape 1536x1024.\nPrimary request: Three friendly adult Indonesian laboratory professionals collaborating at a white and dark-teal bench: a woman analyst with a mint hijab and white coat beside a microscope, a male physician holding an abstract report tablet, and a woman front-office coordinator at a slim terminal. Attractive restrained stylized 3D characters with natural proportions and simple facial features, professional varied poses, accurate coherent hands. A small capped specimen cup and glass slide on bench. No medical emergency. Airy pale mint studio background.\nStyle/medium: Sophisticated soft 3D editorial illustration with matte ceramic surfaces, translucent mint glass, crisp edges, subtle tactile fine texture, soft studio daylight and ambient shadows. Cohesive professional CASA-AI laboratory art direction. Palette: dark teal #0F2B2A, teal #00AFA0, pale mint #D6F0EC and #EFF8F6, restrained lime #C1D72E accents, white. No text, no letters, no numbers, no logo, no watermark, no border, no collage, no invented measured results.\nBackground: Opaque background as described, a complete single polished image.",
+      "transparent": false
+    },
+    {
+      "id": "background-landing-mint",
+      "category": "backgrounds",
+      "title": "Kabut mint",
+      "description": "Latar hero terang dengan ruang kosong luas untuk teks.",
+      "src": "backgrounds/background-landing-mint.png",
+      "prompt": "Use case: stylized-concept\nAsset type: backgrounds asset for CASA-AI laboratory software, wide landscape 1536x1024.\nPrimary request: An atmospheric abstract background inspired by a microscopy lens: translucent mint glass rings and flowing translucent membranes concentrated at the far right edge and lower corners, a tiny lime reflection, extremely airy. The left 60 percent and central area remain almost white and empty for dark text overlay. No equipment or people. Gentle physical refraction, premium frosted glass texture, graceful layered organic curves, subtle depth.\nStyle/medium: Sophisticated soft 3D editorial illustration with matte ceramic surfaces, translucent mint glass, crisp edges, subtle tactile fine texture, soft studio daylight and ambient shadows. Cohesive professional CASA-AI laboratory art direction. Palette: dark teal #0F2B2A, teal #00AFA0, pale mint #D6F0EC and #EFF8F6, restrained lime #C1D72E accents, white. No text, no letters, no numbers, no logo, no watermark, no border, no collage, no invented measured results.\nBackground: Opaque background as described, a complete single polished image.",
+      "transparent": false
+    },
+    {
+      "id": "background-login-glass",
+      "category": "backgrounds",
+      "title": "Kaca laboratorium",
+      "description": "Latar vertikal untuk panel login atau onboarding.",
+      "src": "backgrounds/background-login-glass.png",
+      "prompt": "Use case: stylized-concept\nAsset type: backgrounds asset for CASA-AI laboratory software, portrait 1024x1536.\nPrimary request: An elegant abstract vertical arrangement of overlapping frosted mint glass arcs, a softly lit translucent round microscope-lens disk, and a small lime sphere in the lower third. Upper half is pale mint and very quiet for overlay text. Delicate grounded shadows, premium dimensional materials. No equipment, no people. Restrained clinical elegance.\nStyle/medium: Sophisticated soft 3D editorial illustration with matte ceramic surfaces, translucent mint glass, crisp edges, subtle tactile fine texture, soft studio daylight and ambient shadows. Cohesive professional CASA-AI laboratory art direction. Palette: dark teal #0F2B2A, teal #00AFA0, pale mint #D6F0EC and #EFF8F6, restrained lime #C1D72E accents, white. No text, no letters, no numbers, no logo, no watermark, no border, no collage, no invented measured results.\nBackground: Opaque background as described, a complete single polished image.",
+      "transparent": false
+    },
+    {
+      "id": "background-dashboard-light",
+      "category": "backgrounds",
+      "title": "Lintasan terang",
+      "description": "Latar dashboard putih dengan lintasan sains yang halus.",
+      "src": "backgrounds/background-dashboard-light.png",
+      "prompt": "Use case: stylized-concept\nAsset type: backgrounds asset for CASA-AI laboratory software, wide landscape 1536x1024.\nPrimary request: Extremely subtle white and very pale mint scientific background with sparse thin curved trajectories and tiny translucent capsule-like cell silhouettes confined to far perimeter corners. 85 percent empty warm white, suitable behind dense dashboard cards. Low contrast, no busy patterns, no central subject, no people, no equipment. High quality delicate tactile paper grain.\nStyle/medium: Sophisticated soft 3D editorial illustration with matte ceramic surfaces, translucent mint glass, crisp edges, subtle tactile fine texture, soft studio daylight and ambient shadows. Cohesive professional CASA-AI laboratory art direction. Palette: dark teal #0F2B2A, teal #00AFA0, pale mint #D6F0EC and #EFF8F6, restrained lime #C1D72E accents, white. No text, no letters, no numbers, no logo, no watermark, no border, no collage, no invented measured results.\nBackground: Opaque background as described, a complete single polished image.",
+      "transparent": false
+    },
+    {
+      "id": "background-dashboard-dark",
+      "category": "backgrounds",
+      "title": "Lintasan malam",
+      "description": "Latar dark mode berwarna teal gelap.",
+      "src": "backgrounds/background-dashboard-dark.png",
+      "prompt": "Use case: stylized-concept\nAsset type: backgrounds asset for CASA-AI laboratory software, wide landscape 1536x1024.\nPrimary request: Premium dark teal abstract scientific background, deep #0F2B2A field, softly lit flowing teal ribbons and a few delicate pale mint trajectory curves near the bottom and far right edges, restrained lime pinpoints. Center and upper left mostly uniform and empty for white dashboard content. Soft frosted depth and fine grain, no neon cyberpunk, no equipment or people.\nStyle/medium: Sophisticated soft 3D editorial illustration with matte ceramic surfaces, translucent mint glass, crisp edges, subtle tactile fine texture, soft studio daylight and ambient shadows. Cohesive professional CASA-AI laboratory art direction. Palette: dark teal #0F2B2A, teal #00AFA0, pale mint #D6F0EC and #EFF8F6, restrained lime #C1D72E accents, white. No text, no letters, no numbers, no logo, no watermark, no border, no collage, no invented measured results.\nBackground: Opaque background as described, a complete single polished image.",
+      "transparent": false
+    },
+    {
+      "id": "background-footer-wave",
+      "category": "backgrounds",
+      "title": "Gelombang teal",
+      "description": "Latar lebar untuk banner, penutup halaman, atau presentasi.",
+      "src": "backgrounds/background-footer-wave.png",
+      "prompt": "Use case: stylized-concept\nAsset type: backgrounds asset for CASA-AI laboratory software, panoramic landscape 1536x1024.\nPrimary request: Panoramic abstract composition of smooth dark teal and mint layered paper-like waves sweeping along the lower edge and rightmost edge, a slender lime accent fold. Main background medium teal #00786E with left two thirds empty and visually quiet for white text overlay. Sophisticated tactile dimensional paper materials, no equipment, no people.\nStyle/medium: Sophisticated soft 3D editorial illustration with matte ceramic surfaces, translucent mint glass, crisp edges, subtle tactile fine texture, soft studio daylight and ambient shadows. Cohesive professional CASA-AI laboratory art direction. Palette: dark teal #0F2B2A, teal #00AFA0, pale mint #D6F0EC and #EFF8F6, restrained lime #C1D72E accents, white. No text, no letters, no numbers, no logo, no watermark, no border, no collage, no invented measured results.\nBackground: Opaque background as described, a complete single polished image.",
+      "transparent": false
+    },
+    {
+      "id": "workflow-appointment",
+      "category": "workflow",
+      "title": "Penjadwalan pemeriksaan",
+      "description": "Ilustrasi jadwal dan kartu pemeriksaan.",
+      "src": "workflow/workflow-appointment.png",
+      "prompt": "Use case: stylized-concept\nAsset type: workflow asset for CASA-AI laboratory software, square 1024x1024.\nPrimary request: An elegant desk calendar with blank clean square cells and one lime highlighted cell, small round clock with simple unnumbered face, blank appointment card and a dark teal pen. Precise cohesive isometric object group, all elements fully inside frame with generous margins.\nStyle/medium: Sophisticated soft 3D editorial illustration with matte ceramic surfaces, translucent mint glass, crisp edges, subtle tactile fine texture, soft studio daylight and ambient shadows. Cohesive professional CASA-AI laboratory art direction. Palette: dark teal #0F2B2A, teal #00AFA0, pale mint #D6F0EC and #EFF8F6, restrained lime #C1D72E accents, white. No text, no letters, no numbers, no logo, no watermark, no border, no collage, no invented measured results.\nBackground: Genuinely transparent alpha background; isolated clean cutout, no opaque rectangle, no painted checkerboard, only faint soft contact shadow underneath.",
+      "transparent": true
+    },
+    {
+      "id": "workflow-sample",
+      "category": "workflow",
+      "title": "Penerimaan sampel",
+      "description": "Ilustrasi wadah sampel tertutup dan pencatatan identitas.",
+      "src": "workflow/workflow-sample.png",
+      "prompt": "Use case: stylized-concept\nAsset type: workflow asset for CASA-AI laboratory software, square 1024x1024.\nPrimary request: Two clean translucent clinical specimen cups with closed ribbed teal caps, one accented lime cap, blank white label bands, arranged in a small mint laboratory transport tray beside a handheld barcode scanner and a blank abstract identification tag. Minimal small cream-colored content in cups. No blood. All objects fully inside frame.\nStyle/medium: Sophisticated soft 3D editorial illustration with matte ceramic surfaces, translucent mint glass, crisp edges, subtle tactile fine texture, soft studio daylight and ambient shadows. Cohesive professional CASA-AI laboratory art direction. Palette: dark teal #0F2B2A, teal #00AFA0, pale mint #D6F0EC and #EFF8F6, restrained lime #C1D72E accents, white. No text, no letters, no numbers, no logo, no watermark, no border, no collage, no invented measured results.\nBackground: Genuinely transparent alpha background; isolated clean cutout, no opaque rectangle, no painted checkerboard, only faint soft contact shadow underneath.",
+      "transparent": true
+    },
+    {
+      "id": "workflow-microscope",
+      "category": "workflow",
+      "title": "Perekaman mikroskop",
+      "description": "Mikroskop dan kamera untuk pengambilan video.",
+      "src": "workflow/workflow-microscope.png",
+      "prompt": "Use case: stylized-concept\nAsset type: workflow asset for CASA-AI laboratory software, square 1024x1024.\nPrimary request: One modern white and dark teal binocular laboratory microscope with a small attached digital camera module, a single mint glass slide on the stage, a neatly stacked glass-slide tray nearby, a tiny lime dial accent. Coherent realistic equipment geometry softened into editorial 3D. Entire equipment in frame, no crops.\nStyle/medium: Sophisticated soft 3D editorial illustration with matte ceramic surfaces, translucent mint glass, crisp edges, subtle tactile fine texture, soft studio daylight and ambient shadows. Cohesive professional CASA-AI laboratory art direction. Palette: dark teal #0F2B2A, teal #00AFA0, pale mint #D6F0EC and #EFF8F6, restrained lime #C1D72E accents, white. No text, no letters, no numbers, no logo, no watermark, no border, no collage, no invented measured results.\nBackground: Genuinely transparent alpha background; isolated clean cutout, no opaque rectangle, no painted checkerboard, only faint soft contact shadow underneath.",
+      "transparent": true
+    },
+    {
+      "id": "workflow-video-upload",
+      "category": "workflow",
+      "title": "Unggah video mikroskop",
+      "description": "Ilustrasi upload video untuk analisis.",
+      "src": "workflow/workflow-video-upload.png",
+      "prompt": "Use case: stylized-concept\nAsset type: workflow asset for CASA-AI laboratory software, square 1024x1024.\nPrimary request: A dark-teal-framed floating video thumbnail card showing a few abstract oval sperm-shaped cells with long fine tails in pale mint, a simple white triangular play symbol, a broad friendly teal upload arrow rising toward a small translucent cloud, one stacked frame behind. Compact polished cohesive object group, not a screenshot, no UI text.\nStyle/medium: Sophisticated soft 3D editorial illustration with matte ceramic surfaces, translucent mint glass, crisp edges, subtle tactile fine texture, soft studio daylight and ambient shadows. Cohesive professional CASA-AI laboratory art direction. Palette: dark teal #0F2B2A, teal #00AFA0, pale mint #D6F0EC and #EFF8F6, restrained lime #C1D72E accents, white. No text, no letters, no numbers, no logo, no watermark, no border, no collage, no invented measured results.\nBackground: Genuinely transparent alpha background; isolated clean cutout, no opaque rectangle, no painted checkerboard, only faint soft contact shadow underneath.",
+      "transparent": true
+    },
+    {
+      "id": "workflow-cell-tracking",
+      "category": "workflow",
+      "title": "Pelacakan lintasan sel",
+      "description": "Visual konseptual sel dan jalur pelacakan.",
+      "src": "workflow/workflow-cell-tracking.png",
+      "prompt": "Use case: stylized-concept\nAsset type: workflow asset for CASA-AI laboratory software, square 1024x1024.\nPrimary request: A shallow circular translucent mint microscopy lens dish displaying four stylized sperm-shaped cells with oval heads and single elegant thin tails, each associated with a short distinct curved dotted trajectory in teal or lime, two subtle dark teal tracking corner brackets. Scientific conceptual decorative artwork, not measured patient data, all inside circular scene, no fertilization depiction.\nStyle/medium: Sophisticated soft 3D editorial illustration with matte ceramic surfaces, translucent mint glass, crisp edges, subtle tactile fine texture, soft studio daylight and ambient shadows. Cohesive professional CASA-AI laboratory art direction. Palette: dark teal #0F2B2A, teal #00AFA0, pale mint #D6F0EC and #EFF8F6, restrained lime #C1D72E accents, white. No text, no letters, no numbers, no logo, no watermark, no border, no collage, no invented measured results.\nBackground: Genuinely transparent alpha background; isolated clean cutout, no opaque rectangle, no painted checkerboard, only faint soft contact shadow underneath.",
+      "transparent": true
+    },
+    {
+      "id": "workflow-calibration",
+      "category": "workflow",
+      "title": "Kalibrasi pengukuran",
+      "description": "Ilustrasi skala, kaca preparat, dan pengaturan analisis.",
+      "src": "workflow/workflow-calibration.png",
+      "prompt": "Use case: stylized-concept\nAsset type: workflow asset for CASA-AI laboratory software, square 1024x1024.\nPrimary request: A thick translucent mint microscope slide with fine evenly spaced unnumbered measurement ticks, a dark teal precision adjustment dial with a small lime indicator, a miniature caliper and a small white settings slider tile. Cohesive scientific calibration still life, clear uncluttered objects with generous margins. No illegible text or numeric measurements.\nStyle/medium: Sophisticated soft 3D editorial illustration with matte ceramic surfaces, translucent mint glass, crisp edges, subtle tactile fine texture, soft studio daylight and ambient shadows. Cohesive professional CASA-AI laboratory art direction. Palette: dark teal #0F2B2A, teal #00AFA0, pale mint #D6F0EC and #EFF8F6, restrained lime #C1D72E accents, white. No text, no letters, no numbers, no logo, no watermark, no border, no collage, no invented measured results.\nBackground: Genuinely transparent alpha background; isolated clean cutout, no opaque rectangle, no painted checkerboard, only faint soft contact shadow underneath.",
+      "transparent": true
+    },
+    {
+      "id": "workflow-detection-review",
+      "category": "workflow",
+      "title": "Koreksi deteksi",
+      "description": "Ilustrasi peninjauan kotak deteksi oleh analis.",
+      "src": "workflow/workflow-detection-review.png",
+      "prompt": "Use case: stylized-concept\nAsset type: workflow asset for CASA-AI laboratory software, square 1024x1024.\nPrimary request: A slim white tablet with dark teal frame displaying three conceptual sperm-shaped cells on pale mint, each inside neat teal rectangular detection brackets, a stylus resting diagonally beside it, a small magnifying lens and single lime check chip. Isometric centered equipment group. Abstract display, no readable UI or numbers, no real patient information.\nStyle/medium: Sophisticated soft 3D editorial illustration with matte ceramic surfaces, translucent mint glass, crisp edges, subtle tactile fine texture, soft studio daylight and ambient shadows. Cohesive professional CASA-AI laboratory art direction. Palette: dark teal #0F2B2A, teal #00AFA0, pale mint #D6F0EC and #EFF8F6, restrained lime #C1D72E accents, white. No text, no letters, no numbers, no logo, no watermark, no border, no collage, no invented measured results.\nBackground: Genuinely transparent alpha background; isolated clean cutout, no opaque rectangle, no painted checkerboard, only faint soft contact shadow underneath.",
+      "transparent": true
+    },
+    {
+      "id": "workflow-report-approval",
+      "category": "workflow",
+      "title": "Persetujuan laporan",
+      "description": "Ilustrasi tinjauan dan persetujuan dokter.",
+      "src": "workflow/workflow-report-approval.png",
+      "prompt": "Use case: stylized-concept\nAsset type: workflow asset for CASA-AI laboratory software, square 1024x1024.\nPrimary request: A white clinical report on a dark teal clipboard with simple pale mint horizontal abstract lines and a tiny conceptual teal bar chart, a dark teal fountain pen alongside, a round lime seal with a clear dark teal check symbol. Clean isometric stationery composition, trustworthy, all objects inside frame. No signature text or numbers.\nStyle/medium: Sophisticated soft 3D editorial illustration with matte ceramic surfaces, translucent mint glass, crisp edges, subtle tactile fine texture, soft studio daylight and ambient shadows. Cohesive professional CASA-AI laboratory art direction. Palette: dark teal #0F2B2A, teal #00AFA0, pale mint #D6F0EC and #EFF8F6, restrained lime #C1D72E accents, white. No text, no letters, no numbers, no logo, no watermark, no border, no collage, no invented measured results.\nBackground: Genuinely transparent alpha background; isolated clean cutout, no opaque rectangle, no painted checkerboard, only faint soft contact shadow underneath.",
+      "transparent": true
+    },
+    {
+      "id": "role-front-office",
+      "category": "roles",
+      "title": "Front office",
+      "description": "Tokoh staf registrasi dan penjadwalan pasien.",
+      "src": "roles/role-front-office.png",
+      "prompt": "Use case: stylized-concept\nAsset type: roles asset for CASA-AI laboratory software, square 1024x1024.\nPrimary request: A friendly adult Indonesian woman front-office coordinator with medium tan skin and short dark hair, teal professional blouse, seated behind a small white reception desk with dark teal desktop terminal and blank appointment card, smiling gently toward viewer. Stylized editorial 3D character, natural adult proportions, simple facial features, coherent hands, full compact desk vignette inside frame.\nStyle/medium: Sophisticated soft 3D editorial illustration with matte ceramic surfaces, translucent mint glass, crisp edges, subtle tactile fine texture, soft studio daylight and ambient shadows. Cohesive professional CASA-AI laboratory art direction. Palette: dark teal #0F2B2A, teal #00AFA0, pale mint #D6F0EC and #EFF8F6, restrained lime #C1D72E accents, white. No text, no letters, no numbers, no logo, no watermark, no border, no collage, no invented measured results.\nBackground: Genuinely transparent alpha background; isolated clean cutout, no opaque rectangle, no painted checkerboard, only faint soft contact shadow underneath.",
+      "transparent": true
+    },
+    {
+      "id": "role-analyst",
+      "category": "roles",
+      "title": "Analis laboratorium",
+      "description": "Tokoh analis yang bekerja dengan mikroskop.",
+      "src": "roles/role-analyst.png",
+      "prompt": "Use case: stylized-concept\nAsset type: roles asset for CASA-AI laboratory software, square 1024x1024.\nPrimary request: A friendly adult Indonesian woman laboratory analyst with medium tan skin, pale mint hijab, white lab coat over teal scrubs, seated at a small white bench with a dark teal and white microscope, attentive professional pose, hands resting naturally near the instrument. Stylized editorial 3D character with natural adult proportions and simple facial features. Compact full vignette inside frame.\nStyle/medium: Sophisticated soft 3D editorial illustration with matte ceramic surfaces, translucent mint glass, crisp edges, subtle tactile fine texture, soft studio daylight and ambient shadows. Cohesive professional CASA-AI laboratory art direction. Palette: dark teal #0F2B2A, teal #00AFA0, pale mint #D6F0EC and #EFF8F6, restrained lime #C1D72E accents, white. No text, no letters, no numbers, no logo, no watermark, no border, no collage, no invented measured results.\nBackground: Genuinely transparent alpha background; isolated clean cutout, no opaque rectangle, no painted checkerboard, only faint soft contact shadow underneath.",
+      "transparent": true
+    },
+    {
+      "id": "role-physician",
+      "category": "roles",
+      "title": "Dokter peninjau",
+      "description": "Tokoh dokter yang membaca hasil analisis.",
+      "src": "roles/role-physician.png",
+      "prompt": "Use case: stylized-concept\nAsset type: roles asset for CASA-AI laboratory software, square 1024x1024.\nPrimary request: A friendly adult Indonesian male physician with medium tan skin, short black hair, white coat and teal shirt, small stethoscope draped neatly around neck, seated on a mint stool reviewing a white report tablet with simple blank abstract teal lines. Calm focused posture, stylized editorial 3D natural adult proportions and simple facial features. Whole compact figure and stool in frame.\nStyle/medium: Sophisticated soft 3D editorial illustration with matte ceramic surfaces, translucent mint glass, crisp edges, subtle tactile fine texture, soft studio daylight and ambient shadows. Cohesive professional CASA-AI laboratory art direction. Palette: dark teal #0F2B2A, teal #00AFA0, pale mint #D6F0EC and #EFF8F6, restrained lime #C1D72E accents, white. No text, no letters, no numbers, no logo, no watermark, no border, no collage, no invented measured results.\nBackground: Genuinely transparent alpha background; isolated clean cutout, no opaque rectangle, no painted checkerboard, only faint soft contact shadow underneath.",
+      "transparent": true
+    },
+    {
+      "id": "role-patient",
+      "category": "roles",
+      "title": "Pasien di portal",
+      "description": "Tokoh pasien yang melihat jadwal dan laporan miliknya.",
+      "src": "roles/role-patient.png",
+      "prompt": "Use case: stylized-concept\nAsset type: roles asset for CASA-AI laboratory software, square 1024x1024.\nPrimary request: A friendly adult Indonesian man with medium tan skin and short dark hair, relaxed pale mint shirt and dark teal trousers, seated on a simple contemporary chair, holding a phone and checking his appointment portal with a calm expression. Abstract blank phone screen, no legible information. Stylized editorial 3D natural adult proportions, full person and chair in frame.\nStyle/medium: Sophisticated soft 3D editorial illustration with matte ceramic surfaces, translucent mint glass, crisp edges, subtle tactile fine texture, soft studio daylight and ambient shadows. Cohesive professional CASA-AI laboratory art direction. Palette: dark teal #0F2B2A, teal #00AFA0, pale mint #D6F0EC and #EFF8F6, restrained lime #C1D72E accents, white. No text, no letters, no numbers, no logo, no watermark, no border, no collage, no invented measured results.\nBackground: Genuinely transparent alpha background; isolated clean cutout, no opaque rectangle, no painted checkerboard, only faint soft contact shadow underneath.",
+      "transparent": true
+    },
+    {
+      "id": "role-administrator",
+      "category": "roles",
+      "title": "Administrator sistem",
+      "description": "Tokoh pengelola akun dan operasional laboratorium.",
+      "src": "roles/role-administrator.png",
+      "prompt": "Use case: stylized-concept\nAsset type: roles asset for CASA-AI laboratory software, square 1024x1024.\nPrimary request: A friendly adult Indonesian woman with medium tan skin, dark hair in a neat bun, teal professional shirt, seated at a compact white desk monitoring two dark teal screens with simple abstract workflow blocks, a small mint shield-lock emblem next to the screens. Stylized editorial 3D natural adult proportions, coherent hands, whole desk vignette inside frame.\nStyle/medium: Sophisticated soft 3D editorial illustration with matte ceramic surfaces, translucent mint glass, crisp edges, subtle tactile fine texture, soft studio daylight and ambient shadows. Cohesive professional CASA-AI laboratory art direction. Palette: dark teal #0F2B2A, teal #00AFA0, pale mint #D6F0EC and #EFF8F6, restrained lime #C1D72E accents, white. No text, no letters, no numbers, no logo, no watermark, no border, no collage, no invented measured results.\nBackground: Genuinely transparent alpha background; isolated clean cutout, no opaque rectangle, no painted checkerboard, only faint soft contact shadow underneath.",
+      "transparent": true
+    },
+    {
+      "id": "empty-samples",
+      "category": "empty-states",
+      "title": "Belum ada sampel",
+      "description": "Ilustrasi untuk antrean sampel yang masih kosong.",
+      "src": "empty-states/empty-samples.png",
+      "prompt": "Use case: stylized-concept\nAsset type: empty-states asset for CASA-AI laboratory software, square 1024x1024.\nPrimary request: A small clean empty mint laboratory specimen rack with four circular slots, one blank white sample tag resting nearby and a tiny dark teal magnifying glass with lime handle detail. Calm inviting minimal still life, no filled containers, no urgency, centered with very generous margins.\nStyle/medium: Sophisticated soft 3D editorial illustration with matte ceramic surfaces, translucent mint glass, crisp edges, subtle tactile fine texture, soft studio daylight and ambient shadows. Cohesive professional CASA-AI laboratory art direction. Palette: dark teal #0F2B2A, teal #00AFA0, pale mint #D6F0EC and #EFF8F6, restrained lime #C1D72E accents, white. No text, no letters, no numbers, no logo, no watermark, no border, no collage, no invented measured results.\nBackground: Genuinely transparent alpha background; isolated clean cutout, no opaque rectangle, no painted checkerboard, only faint soft contact shadow underneath.",
+      "transparent": true
+    },
+    {
+      "id": "empty-reports",
+      "category": "empty-states",
+      "title": "Belum ada laporan",
+      "description": "Ilustrasi untuk daftar laporan yang masih kosong.",
+      "src": "empty-states/empty-reports.png",
+      "prompt": "Use case: stylized-concept\nAsset type: empty-states asset for CASA-AI laboratory software, square 1024x1024.\nPrimary request: An elegant empty dark teal document tray with one completely blank white sheet gently curling above it, small translucent mint folder behind, one tiny lime paperclip. Calm quiet minimal still life, clean centered composition with very generous margins, no charts or marks on sheet.\nStyle/medium: Sophisticated soft 3D editorial illustration with matte ceramic surfaces, translucent mint glass, crisp edges, subtle tactile fine texture, soft studio daylight and ambient shadows. Cohesive professional CASA-AI laboratory art direction. Palette: dark teal #0F2B2A, teal #00AFA0, pale mint #D6F0EC and #EFF8F6, restrained lime #C1D72E accents, white. No text, no letters, no numbers, no logo, no watermark, no border, no collage, no invented measured results.\nBackground: Genuinely transparent alpha background; isolated clean cutout, no opaque rectangle, no painted checkerboard, only faint soft contact shadow underneath.",
+      "transparent": true
+    },
+    {
+      "id": "empty-appointments",
+      "category": "empty-states",
+      "title": "Belum ada jadwal",
+      "description": "Ilustrasi untuk jadwal pemeriksaan kosong.",
+      "src": "empty-states/empty-appointments.png",
+      "prompt": "Use case: stylized-concept\nAsset type: empty-states asset for CASA-AI laboratory software, square 1024x1024.\nPrimary request: A small white and mint standing desk calendar with completely blank grid cells, a small dark teal analog clock with no numerals, a lime bookmark tucked beside it. Welcoming calm minimalist object group, centered with very generous margins, no alarm or urgency.\nStyle/medium: Sophisticated soft 3D editorial illustration with matte ceramic surfaces, translucent mint glass, crisp edges, subtle tactile fine texture, soft studio daylight and ambient shadows. Cohesive professional CASA-AI laboratory art direction. Palette: dark teal #0F2B2A, teal #00AFA0, pale mint #D6F0EC and #EFF8F6, restrained lime #C1D72E accents, white. No text, no letters, no numbers, no logo, no watermark, no border, no collage, no invented measured results.\nBackground: Genuinely transparent alpha background; isolated clean cutout, no opaque rectangle, no painted checkerboard, only faint soft contact shadow underneath.",
+      "transparent": true
+    },
+    {
+      "id": "empty-search",
+      "category": "empty-states",
+      "title": "Pencarian belum cocok",
+      "description": "Ilustrasi ketika pencarian tidak menemukan data.",
+      "src": "empty-states/empty-search.png",
+      "prompt": "Use case: stylized-concept\nAsset type: empty-states asset for CASA-AI laboratory software, square 1024x1024.\nPrimary request: A large dark teal magnifying glass with translucent mint lens hovering over two blank white file cards, a small lime rounded tab on one card, soft dimensional miniature objects, quiet curious mood. Centered minimal compact composition with very generous margins, no question marks or letters.\nStyle/medium: Sophisticated soft 3D editorial illustration with matte ceramic surfaces, translucent mint glass, crisp edges, subtle tactile fine texture, soft studio daylight and ambient shadows. Cohesive professional CASA-AI laboratory art direction. Palette: dark teal #0F2B2A, teal #00AFA0, pale mint #D6F0EC and #EFF8F6, restrained lime #C1D72E accents, white. No text, no letters, no numbers, no logo, no watermark, no border, no collage, no invented measured results.\nBackground: Genuinely transparent alpha background; isolated clean cutout, no opaque rectangle, no painted checkerboard, only faint soft contact shadow underneath.",
+      "transparent": true
+    }
+  ]
+}

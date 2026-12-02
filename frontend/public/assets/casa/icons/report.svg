@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#0F2B2A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="report-title">
+  <title id="report-title">Laporan</title>
+  <path d="M16 7h23l11 11v35a4 4 0 0 1-4 4H16a4 4 0 0 1-4-4V11a4 4 0 0 1 4-4Z" fill="#FFFFFF"/>
+  <path d="M38 7v12h12" fill="#D6F0EC"/>
+  <path d="M20 17h10m-10 8h21"/>
+  <rect x="20" y="36" width="5" height="10" rx="1" fill="#D6F0EC" stroke="none"/>
+  <rect x="28" y="31" width="5" height="15" rx="1" fill="#00AFA0" stroke="none"/>
+  <rect x="36" y="34" width="5" height="12" rx="1" fill="#C1D72E" stroke="none"/>
+  <path d="M20 50h21" stroke="#00AFA0"/>
+</svg>

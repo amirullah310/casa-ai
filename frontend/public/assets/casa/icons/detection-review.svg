@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#0F2B2A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="detection-review-title">
+  <title id="detection-review-title">Tinjauan deteksi</title>
+  <rect x="7" y="10" width="47" height="36" rx="4" fill="#D6F0EC"/>
+  <path d="M17 19h-3v17h18v-3m-3-14h3v4" stroke="#00AFA0" stroke-dasharray="3 3"/>
+  <ellipse cx="21" cy="27" rx="4" ry="3" fill="#00AFA0"/>
+  <path d="M25 27c3-3 4 4 7 0"/>
+  <path d="M25 46v7m-8 1h20"/>
+  <circle cx="44" cy="39" r="10" fill="#FFFFFF"/>
+  <path d="m51 46 7 8"/>
+  <path d="m39 39 3 3 6-7" stroke="#00AFA0"/>
+  <circle cx="47" cy="18" r="2" fill="#C1D72E" stroke="none"/>
+</svg>
