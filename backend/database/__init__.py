@@ -20,7 +20,7 @@ Mulai cepat:
 """
 
 __version__ = "1.0.0"
-__author__ = "CASA-AI Development Team"
+__author__ = "Amirullah"
 
 # Impor fungsi yang sering dipakai agar mudah diakses
 from .db_connection import (

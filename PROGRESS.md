@@ -1,6 +1,6 @@
 # Progres Pengembangan CASA-AI
 
-Tim KAPAN YA DI POST KAMPUS, Politeknik Negeri Lhokseumawe. Status per 18 Oktober 2026.
+Proyek pribadi Amirullah ([@amirullah310](https://github.com/amirullah310)). Status per 18 Oktober 2026.
 
 Dokumen ini mencatat apa yang sudah dibangun, bagaimana sistem bekerja, dan apa yang berubah dari proposal awal. Hasil pengujian lengkap ada di [TESTING.md](TESTING.md), catatan kendali mutu perhitungan ada di [QC.md](QC.md).
 
