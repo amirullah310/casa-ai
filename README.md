@@ -89,7 +89,7 @@ Setiap pemeriksaan bergerak dari `REGISTERED` → `IN_PROGRESS` → `PENDING_REV
 
 ## 📊 Hasil Model
 
-Model dilatih pada dataset VISEM-Tracking (15.440 gambar train, 1.929 valid, 1.932 test).
+Model dilatih pada dataset [VISEM-Tracking](https://www.kaggle.com/datasets/vlbthambawita/visemtracking) (lisensi CC BY 4.0; 15.440 gambar train, 1.929 valid, 1.932 test).
 
 | Metrik validasi (epoch 50) | Nilai |
 | --- | --- |
