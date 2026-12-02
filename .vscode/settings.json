@@ -1,0 +1,5 @@
+{
+  "terminal.integrated.env.windows": {
+    "YOLO_CONFIG_DIR": "${workspaceFolder}\\.cache\\yolo"
+  }
+}

@@ -1,0 +1,63 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+
+# Datasets
+daatsets sperm/
+dataset/
+train model/dataset/
+
+# Large binaries/videos/models/documents
+*.zip
+*.rar
+*.avi
+*.mp4
+*.webm
+#*.pt
+*.onnx
+*.cache
+*.pdf
+.tmp/
+.cache/
+
+# Images
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+
+
+# Output/upload dirs
+backend/outputs/
+backend/uploads/
+backend/data/calibration.json
+backend/data/corrections/
+runs/
+train model/runs/
+
+*.CLAUDE.md 
+
+
+# Database lokal: file sementara SQLite dan backup berisi data pasien, jangan di-commit
+backend/database/*.db-wal
+backend/database/*.db-shm
+backend/database/*.backup-*.db
+
+# Video rekaman besar (>100MB, ditolak GitHub)
+*.mkv
+
+# Repo terpisah (punya GitHub sendiri)
+algoritma-genetika/
+
+# Database lokal berisi data pasien & sesi login (dibuat ulang dari schema.sql + seed)
+backend/database/*.db
+
+# Bahan presentasi, thumbnail, dan catatan pribadi (bukan bagian program)
+PPT-CASA-AI/
+*.pptx
+~$*
+/pilihan-wajah-thumbnail.png
+/catatan-belajar.md
